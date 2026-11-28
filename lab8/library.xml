@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<library>
+    <book id="1" total="5" available="3">
+        <title>Java Programming</title>
+        <author>James Gosling</author>
+        <year>2020</year>
+        <price>49.99</price>
+        <category>programming</category>
+    </book>
+    <book id="2" total="4" available="4">
+        <title>Design Patterns</title>
+        <author>Erich Gamma</author>
+        <year>1994</year>
+        <price>39.99</price>
+        <category>computer-science</category>
+    </book>
+    <book id="3" total="6" available="2">
+        <title>Effective Java</title>
+        <author>Joshua Bloch</author>
+        <year>2018</year>
+        <price>45.00</price>
+        <category>programming</category>
+    </book>
+    <book id="4" total="3" available="1">
+        <title>Clean Code</title>
+        <author>Robert Martin</author>
+        <year>2008</year>
+        <price>37.50</price>
+        <category>programming</category>
+    </book>
+    <book id="5" total="4" available="3">
+        <title>Clean Architecture</title>
+        <author>Robert Martin</author>
+        <year>2017</year>
+        <price>42.00</price>
+        <category>computer-science</category>
+    </book>
+    <book id="6" total="2" available="2">
+        <title>The Clean Coder</title>
+        <author>Robert Martin</author>
+        <year>2011</year>
+        <price>34.90</price>
+        <category>programming</category>
+    </book>
+    <book id="7" total="5" available="5">
+        <title>Introduction to Algorithms</title>
+        <author>Thomas Cormen</author>
+        <year>2022</year>
+        <price>79.99</price>
+        <category>algorithms</category>
+    </book>
+    <book id="8" total="3" available="2">
+        <title>Algorithms Unlocked</title>
+        <author>Thomas Cormen</author>
+        <year>2013</year>
+        <price>29.50</price>
+        <category>algorithms</category>
+    </book>
+    <book id="9" total="4" available="1">
+        <title>Refactoring</title>
+        <author>Martin Fowler</author>
+        <year>2018</year>
+        <price>47.00</price>
+        <category>programming</category>
+    </book>
+    <book id="10" total="3" available="3">
+        <title>Patterns of Enterprise Application Architecture</title>
+        <author>Martin Fowler</author>
+        <year>2002</year>
+        <price>54.00</price>
+        <category>architecture</category>
+    </book>
+    <book id="11" total="5" available="4">
+        <title>Computer Networking</title>
+        <author>James Kurose</author>
+        <year>2021</year>
+        <price>64.50</price>
+        <category>networks</category>
+    </book>
+    <book id="12" total="3" available="0">
+        <title>Operating System Concepts</title>
+        <author>Abraham Silberschatz</author>
+        <year>2018</year>
+        <price>68.00</price>
+        <category>operating-systems</category>
+    </book>
+    <book id="13" total="4" available="4">
+        <title>Database System Concepts</title>
+        <author>Abraham Silberschatz</author>
+        <year>2019</year>
+        <price>71.20</price>
+        <category>databases</category>
+    </book>
+    <book id="14" total="6" available="5">
+        <title>The Java Virtual Machine Specification</title>
+        <author>James Gosling</author>
+        <year>2014</year>
+        <price>44.00</price>
+        <category>computer-science</category>
+    </book>
+    <book id="15" total="3" available="2">
+        <title>Structure and Interpretation of Computer Programs</title>
+        <author>Harold Abelson</author>
+        <year>1996</year>
+        <price>48.75</price>
+        <category>computer-science</category>
+    </book>
+    <book id="16" total="5" available="3">
+        <title>Modern Operating Systems</title>
+        <author>Andrew Tanenbaum</author>
+        <year>2014</year>
+        <price>59.00</price>
+        <category>operating-systems</category>
+    </book>
+</library>
